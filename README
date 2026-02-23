@@ -1,26 +1,27 @@
-A simple and responsive PC Store website built using HTML, CSS, and JavaScript.
-This project showcases PC components, allows users to browse products, and proceed to a checkout page.
+# 🏎️ Velox Systems | Premium PC Building Platform
 
-Features
+A high-fidelity, responsive web application designed for PC enthusiasts to explore, customize, and purchase high-performance computing systems. 
 
-Clean and modern UI
+## 🌐 Live Demo
+**Check out the live site here:** [ict-semester-project.vercel.app](https://ict-semester-project.vercel.app)
 
-Product listing for PC components
+## ✨ Key Features
+* **Cinematic UI:** A dark-themed, modern interface inspired by high-end gaming aesthetics.
+* **Dynamic Customization:** Seamlessly browse through components and pre-built systems.
+* **Responsive Engine:** Fully optimized for desktops, tablets, and mobile devices.
+* **Streamlined Flow:** Integrated navigation from product selection to a "Thank You" confirmation page.
 
-“Buy Now” button redirects to checkout page
+## 🛠️ Tech Stack
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-Responsive layout for different screen sizes
+## 👥 The Development Team
+This project was a collaborative effort for our 1st-semester BSCS program. Every member contributed equally to the design, development, and implementation:
+* **Ahsan Hayat**
+* **Hassan Farooq**
+* **Fahad Zubair**
 
-Easy to customize and extend
-
-Technologies Used
-
-HTML5 – Structure of the website
-
-CSS3 – Styling and layout
-
-JavaScript – Basic interactivity
-
-License
-
-This project is open for educational use and personal learning.
+## 📜 License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
