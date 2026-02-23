@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png">
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <title>Velox Systems</title>
+    <style>
+         body
+        {
+            color: white;
+            background-color: rgb(33, 33, 35);
+            margin: 0px;
+            font-family: 'Montserrat', sans-serif;
+        }
+         nav
+        {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(10px); /* Blurs background behind nav */
+        text-align: center;
+        background: rgba(255, 255, 255, 0.1);
+        text-decoration: none;  /* Removes underline from nav */
+        overflow: hidden;   /* Prevents overflow */
+        padding: 10px 0;
+        margin: 0px;
+        }
+        .brand-name h1 
+        {
+            color: white;
+            font-size: 2rem;
+            font-weight: 900;
+            margin: 0px 50px;
+            font-style: italic;
+            cursor: pointer;
+         }
+        .nav-links
+        {
+            display: flex;
+            gap: 10px;
+            margin: 0px 20px;
+        }
+        .nav-links a 
+        {
+            color: #cccccc; 
+            text-decoration: none;
+            padding: 10px 15px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+        .nav-links a:hover {
+            color: #8800ff;
+        }
+        h1, h2, h3, nav a, .btn {
+        font-family: 'Orbitron', sans-serif;
+        letter-spacing: 2px;
+        text-transform: uppercase; /* This forces the text to be UPPERCASE */
+        }
+        .main-header {
+            height: 425px;
+            background-image: linear-gradient(
+                rgba(0,0,0,0.65),
+                rgba(0,0,0,0.65)
+            ), url("https://www.shutterstock.com/image-photo/professional-gaming-pc-headset-computer-600nw-2505786561.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .main-header h1 {
+            font-weight: bold;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 40px;
+        }
+        .main-header p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .builder-container {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 30px;
+            margin: auto;
+            
+        }
+        .builder-container h1 {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            color: rgb(255, 255, 255);
+        }
+        .component-group {
+            margin: 15px 0;
+            text-align: left;
+            display: flex;
+            gap: 10px;
+            border: solid #444 1px;
+            padding: 10px;
+            border-radius: 8px;
+            justify-content: space-between;
+        }
+        .component-group label {
+            width: 200px;
+            font-weight: bold;
+            line-height: 32px;
+            display: flex;
+            justify-content: space-around;
+        }
+        .component-select {
+            width: 300px;     
+            padding: 8px;
+            border-radius: 4px;
+            border: none;
+        }
+        .total-section {
+            margin-top: 30px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .total-price {
+            color: #00ff00;
+            margin-left: 10px;
+        }
+        .order-btn {
+            margin-top: 20px;
+            padding: 12px 30px;
+            font-size: 18px;
+            background-color: #00aa00;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .order-btn:hover {
+            background-color: #008800;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="main-header">
+        <h1>Build Your Custom PC</h1>
+        <br><p>Designed by you. Powered for everything</p>
+    </div>
+     <nav>
+        <div class="brand-name">
+            <h1>VELOX</h1>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="prebuilt.html">Pre-built PCs</a>
+            <a href="custom.html">Custom PCs</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+    <div class="builder-container">
+
+        <div class="component-group">
+            <label>Processor (CPU)</label>  <!-- label is used to associate text with the select element -->
+            <select class="component-select" onchange="calculateTotal()">  <!-- select element is used to create a dropdown menu -->
+                <option value="0">-- Select CPU --</option>
+                <optgroup label="Intel">  <!-- optgroup is used to group related options -->
+                    <option value="35000">Intel Core i5 12400F (Rs. 35,000)</option>
+                    <option value="55000">Intel Core i7 12700K (Rs. 55,000)</option>
+                    <option value="85000">Intel Core i9 12900K (Rs. 85,000)</option>
+                    <option value="45000">Intel Core i5 13400F (Rs. 45,000)</option>
+                    <option value="110000">Intel Core i9 13900K (Rs. 110,000)</option>
+                </optgroup>
+                <optgroup label="AMD">
+                    <option value="40000">AMD Ryzen 5 5600X (Rs. 40,000)</option>
+                    <option value="60000">AMD Ryzen 7 5800X3D (Rs. 60,000)</option>
+                    <option value="50000">AMD Ryzen 5 7600X (Rs. 50,000)</option>
+                    <option value="95000">AMD Ryzen 9 7900X (Rs. 95,000)</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="component-group">
+            <label>Graphics Card</label>
+            <select class="component-select" onchange="calculateTotal()">
+                <option value="0">-- Select GPU --</option>
+                <optgroup label="NVIDIA">
+                    <option value="45000">GTX 1660 Super (Rs. 45,000)</option>
+                    <option value="85000">RTX 3060 12GB (Rs. 85,000)</option>
+                    <option value="120000">RTX 4070 (Rs. 120,000)</option>
+                    <option value="250000">RTX 4080 (Rs. 250,000)</option>
+                    <option value="550000">RTX 4090 (Rs. 550,000)</option>
+                </optgroup>
+                <optgroup label="AMD">
+                    <option value="75000">RX 6600 XT (Rs. 75,000)</option>
+                    <option value="140000">RX 7800 XT (Rs. 140,000)</option>
+                    <option value="280000">RX 7900 XTX (Rs. 280,000)</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="component-group">
+            <label>Memory (RAM)</label>
+            <select class="component-select" onchange="calculateTotal()">
+                <option value="0">-- Select RAM --</option>
+                <option value="8000">8GB DDR4 3200MHz (Rs. 8,000)</option>
+                <option value="15000">16GB DDR4 3200MHz (Rs. 15,000)</option>
+                <option value="28000">32GB DDR4 3600MHz (Rs. 28,000)</option>
+                <option value="22000">16GB DDR5 5200MHz (Rs. 22,000)</option>
+                <option value="35000">32GB DDR5 6000MHz (Rs. 35,000)</option>
+                <option value="65000">64GB DDR5 6000MHz (Rs. 65,000)</option>
+            </select>
+        </div>
+
+        <div class="component-group">
+            <label>Storage</label>
+            <select class="component-select" onchange="calculateTotal()">
+                <option value="0">-- Select Storage --</option>
+                <option value="6000">256GB NVMe SSD (Rs. 6,000)</option>
+                <option value="10000">512GB NVMe SSD (Rs. 10,000)</option>
+                <option value="18000">1TB NVMe SSD (Rs. 18,000)</option>
+                <option value="35000">2TB NVMe Gen4 SSD (Rs. 35,000)</option>
+                <option value="4000">1TB HDD (Rs. 4,000)</option>
+                <option value="8000">2TB HDD (Rs. 8,000)</option>
+            </select>
+        </div>
+
+        <div class="component-group">
+            <label>Power Supply</label>
+            <select class="component-select" onchange="calculateTotal()">
+                <option value="0">-- Select PSU --</option>
+                <option value="8000">500W Bronze Rated (Rs. 8,000)</option>
+                <option value="12000">650W Gold Rated (Rs. 12,000)</option>
+                <option value="18000">750W Gold Modular (Rs. 18,000)</option>
+                <option value="25000">850W Platinum Rated (Rs. 25,000)</option>
+                <option value="35000">1000W Titanium Rated (Rs. 35,000)</option>
+            </select>
+        </div>
+
+        <div class="component-group">
+            <label>PC Case</label>
+            <select class="component-select" onchange="calculateTotal()">
+                <option value="0">-- Select Case --</option>
+                <option value="5000">Standard Black Case (Rs. 5,000)</option>
+                <option value="12000">RGB Gaming Tower (Rs. 12,000)</option>
+                <option value="15000">White Mesh Airflow (Rs. 15,000)</option>
+                <option value="20000">Premium Glass Case (Rs. 20,000)</option>
+                <option value="35000">Dual Chamber Showroom (Rs. 35,000)</option>
+            </select>
+        </div>
+
+        <div class="total-section">
+            <span>Estimated Total:</span>
+            <output id="totalDisplay">Rs. 0</output>
+        </div>
+        <br>
+        
+
+        <button class="order-btn" onclick="validateAndCheckout()">Buy Now</button>
+    </div>
+    <footer>
+        &copy; 2025 VELOX. All Rights Reserved. <br>
+    </footer>
+
+    <script>
+        function calculateTotal() {
+            const selects = document.querySelectorAll('.component-select'); // Select all dropdowns
+            let total = 0;
+            //main loop
+            //     Start      Stop condition    Step
+            for (let i = 0; i < selects.length; i++) {
+            // Access the specific dropdown at position 'i'
+             total += parseInt(selects[i].value); // parseInt converts string to integer
+            }
+            // Added .toLocaleString() for commas
+            document.getElementById('totalDisplay').innerText = 'Rs. ' + total.toLocaleString();  // toLocaleSting add commas to integer e.g 10,000
+            // .innerText wipes out previous text and adds new text 
+        }
+
+        function validateAndCheckout() {
+            const selects = document.querySelectorAll('.component-select');
+            let allSelected = true;
+
+        for (let i = 0; i < selects.length; i++) {
+    
+        // We access the specific item in the list using [i]
+        if (selects[i].value === "0") {
+        allSelected = false;
+        break; // This stops the loop immediately once an unselected item is found
+    }
+}
+
+            if (allSelected) {
+                // 1. GET THE PRICE
+                let priceText = document.getElementById('totalDisplay').innerText;
+                
+                // 2. SAVE THE PRICE
+                localStorage.setItem('cartTotal', priceText);  // cartTotal is the key name
+
+                // 3. GO TO CHECKOUT
+                window.location.href = 'checkout.html';
+            } else {
+                alert("Please select all PC components before proceeding!");
+            }
+        }
+    </script>
+</body>
+</html>

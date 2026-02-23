@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velox Systems</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        header
+        {
+        background-image:linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("https://wallpapercave.com/wp/wp11876447.jpg");
+        height: 450px;
+        background-size: cover;     /* Ensures the image covers the entire header */
+        background-position: center; /* Centers the image */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        }
+        
+        nav
+        {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(10px); /* Blurs background behind nav */
+        text-align: center;
+        background: rgba(255, 255, 255, 0.1);
+        text-decoration: none;
+        overflow: hidden;
+        padding: 10px 0;
+        margin: 0px;
+        }
+        
+    
+        .brand-name h1 {
+            color: white;
+            margin: 0px 50px;
+            font-size: 2rem; /* Larger logo size */
+            font-weight: 900; /* Extra Thick */
+            font-style: italic; /* Slanted for speed (Velox means Speed) */
+            letter-spacing: 1px;
+            cursor: pointer;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3); /* Subtle shine */
+        }
+        .nav-links
+        {
+            display: flex;
+            gap: 10px;
+            margin: 0px 20px;
+        }
+        .nav-links a 
+        {
+            color: #cccccc; 
+            text-decoration: none;
+            padding: 10px 15px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+        .nav-links a:hover {
+            color: #8800ff;
+        }
+        body
+        {
+            color: white;
+            background-color: rgb(33, 33, 35);
+            margin: 0px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        header h1
+        {
+            padding-top: 25px;
+            color: white;
+            text-align: center;
+        }
+        header p
+        {
+            color:white;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        h1, h2, h3, nav a, .btn {
+        font-family: 'Orbitron', sans-serif;
+
+        letter-spacing: 2px;
+        text-transform: uppercase; /*Makes all headers uppercase */
+        }
+        .section-title {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        .content
+        {
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+        .intro-text
+        {
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .container
+        {
+            padding: 20px;
+        }
+        footer
+        {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+        }
+        .card-grid
+        {
+            margin-top: 20px;
+            display: flex;
+            justify-content:center;
+            gap: 20px;
+            flex-wrap: wrap; /* if the screen is too small, the cards will wrap to a new line */
+        }
+        .card 
+        {
+            background: rgba(255, 255, 255, 0.05);      /* Glass effect */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            width: 300px;
+            text-align: left;
+            overflow: hidden; /* make the image's corners rounded */
+        }
+        .card:hover {
+            transform: translateY(-10px);       /* Floats up on hover by 10 pixels */
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #68089b;
+        }
+        .card-image 
+        {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;     /* Ensures the image covers the area without distortion */
+        }
+        .card-text {
+            text-align: center;
+            padding: 15px;
+            color: white;
+        }
+        .card a{
+            text-decoration: none;      /* Removes underline from links */
+        }
+        .card h3 {
+            color: #8800ff; 
+            margin-top: 0;
+        }
+        
+        </style>
+</head>
+<body>
+   
+    <header>
+        <h1>WELCOME TO VELOX</h1>
+        <p>Your one-stop shop for custom and pre-built computers!</p>
+    </header>
+    <nav>
+        <div class="brand-name">
+            <h1>VELOX</h1>             <!-- wordmark logo -->
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="prebuilt.html">Pre-built PCs</a>
+            <a href="custom.html">Custom PCs</a>
+            <a href="login.html">Login</a>
+        </div>
+    </nav>
+      <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <p class="intro-text">
+            We don't just assemble parts. We craft machines designed for domination. 
+            From cable management to thermal paste application, every detail is handled by experts.
+        </p>
+
+        <div class="card-grid">
+            
+            <div class="card">
+                <a href="prebuilt.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJeoNPILbChSeG10CyfJdL3LqAY92N-Ji-BQ&s" alt="Prebuilt PC" class="card-image">
+                <div class="card-text">
+                    <h3>Pre-Built PCs</h3>
+                    <p>Don't want to wait? Grab a system that is tested, benchmarked, and ready to ship within 24 hours.</p>
+                </div>
+                </a>
+            </div>
+
+            <div class="card">
+                <a href="custom.html">
+                <img src="https://cdn.sanity.io/images/fjpxug5i/production/e2a59e863e23cee781b5d8fbc92f0fb74dd4b048-1792x1024.webp?w=1792&q=100&auto=format" alt="Custom PC" class="card-image">
+                <div class="card-text">
+                    <h3>Custom PCs</h3>
+                    <p>You pick the parts, we build the beast. Choose from thousands of components to create your dream rig.</p>
+                </div>
+            </div>
+            </a>
+        </div>
+    </div>
+    <footer>
+        &copy;VELOX SYSTEMS. All Rights Reserved. <br>   <!-- &copy is for copyright symbol -->
+    </footer>
+</body>
+</html>
